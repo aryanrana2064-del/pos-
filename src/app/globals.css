@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Global dark-mode remap for utility classes used across components */
+.dark body { background: #151922; color: #e2e8f0; }
+.dark .bg-white { background-color: #1e2433 !important; }
+.dark .bg-neutral-50 { background-color: #161b28 !important; }
+.dark .bg-neutral-100 { background-color: #232a3d !important; }
+.dark .bg-neutral-200 { background-color: #2b3450 !important; }
+.dark .hover\:bg-neutral-50:hover { background-color: #232a3d !important; }
+.dark .hover\:bg-neutral-200:hover { background-color: #2b3450 !important; }
+.dark .text-neutral-900, .dark .text-neutral-800 { color: #e8ecf4 !important; }
+.dark .text-neutral-700 { color: #c3cad9 !important; }
+.dark .text-neutral-600 { color: #a8b2c5 !important; }
+.dark .text-neutral-500 { color: #8b96ab !important; }
+.dark .text-neutral-400 { color: #6b7690 !important; }
+.dark .border-neutral-200, .dark .border-neutral-300 { border-color: #333c52 !important; }
+.dark .bg-amber-50 { background-color: #3a2f10 !important; }
+.dark .bg-red-50 { background-color: #3d1a1a !important; }
+.dark .bg-emerald-50 { background-color: #0f2e22 !important; }
+.dark input, .dark select, .dark textarea { color-scheme: dark; }
+.dark .shadow-sm, .dark .shadow-md { box-shadow: 0 1px 3px rgba(0,0,0,.4) !important; }
+.dark .ring-1 { --tw-ring-color: #333c52 !important; }
+
+body {
+  font-family: var(--font-geist-sans), Arial, Helvetica, sans-serif;
+  background: #eef1f5;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+::selection {
+  background: #0f766e;
+  color: white;
+}
+
+@media print {
+  body * {
+    visibility: hidden;
+  }
+  #receipt-print, #receipt-print * {
+    visibility: visible;
+  }
+  #receipt-print {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+  }
+}

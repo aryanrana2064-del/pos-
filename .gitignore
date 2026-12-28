@@ -1,0 +1,8 @@
+dist/
+.next/
+node_modules/
+data/
+*.db
+*.log
+.DS_Store
+.env.local
